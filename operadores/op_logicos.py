@@ -16,4 +16,4 @@ resultado8 = False | False  # resultado False
 resultado9 = not True       # resultado False
 resultado10 = not 8 > 10       # resultado True
 
-print(resultado10)
+print(resultado8)
